@@ -1,6 +1,6 @@
 Welcome to the svyIdle wiki!
 # Introduction
-svyIdle is a service that can be used to check if a user is idle.
+svyIdle is a service that can be used to check if a user is idle.  Service built for NGclient specific.
 
 # Example Usage
 ```js
