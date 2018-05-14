@@ -35,16 +35,7 @@ function show() {
 	application.output('window shown');
 }
 
-
-/**
- * @properties={typeid:24,uuid:"38447CF4-D8CE-4874-98EA-98255FCB1C35"}
- */
-function setupIdle(){
-	plugins.svyIdle.onIdle(idle,active,hide,show,null,5000,true,false,false);	
-}
-
-
-//Then call the onIdle method.
+//Then call the onIdle method, and pass in callback methods to execute when idle or windows hidden
 plugins.svyIdle.onIdle(idle,active,hide,show,null,5000,true,false,false);
 });
 ```
