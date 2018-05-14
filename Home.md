@@ -1,6 +1,6 @@
 Welcome to the svyIdle wiki!
 # Introduction
-svyIdle is a service that can be used to check if a user is idle.  Service built for NGclient specific.
+Simple web service to check if a user is idle or if browser window no longer active (NGclient only)
 
 # Example Usage
 ```js
@@ -35,7 +35,7 @@ function show() {
 	application.output('window shown');
 }
 
-//Then call the onIdle method, and pass in callback methods to execute when idle or windows hidden
+//Then call the onIdle method and pass in callback methods to execute when idle or when windows become hidden/active.
 plugins.svyIdle.onIdle(idle,active,hide,show,null,5000,true,false,false);
 });
 ```
