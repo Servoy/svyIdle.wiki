@@ -51,8 +51,8 @@ plugins.svyIdle.onIdle(idle,active,hide,show,null,5000,true,false,false);
 
 # API
 ## Method Summary
-### getFingerPrint
-call the service and returns a callback function with two parameters (results and components)
+### onIdle
+execute service
 
 **Params**
 
